@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">低龄学生端参考图：首页 Hero</title>
+  <desc id="desc">基于会话中上传参考图整理的低龄主题视觉稿：奶油背景、粗描边、卡通伙伴、闯关按钮和星星目标。</desc>
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffef9f"/>
+      <stop offset="0.52" stop-color="#d3f6e4"/>
+      <stop offset="1" stop-color="#9bddff"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8db"/>
+      <stop offset="1" stop-color="#f8fbef"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#83dff5"/>
+      <stop offset="1" stop-color="#fff0a8"/>
+    </linearGradient>
+    <pattern id="triangles" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 0h48L24 24z" fill="#ffffff" opacity="0.16"/>
+      <path d="M24 24h48L48 48z" fill="#ffffff" opacity="0.12"/>
+    </pattern>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="0" flood-color="#26324a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#page)"/>
+  <rect width="1200" height="675" fill="url(#triangles)" opacity="0.7"/>
+
+  <rect x="70" y="34" width="1060" height="560" rx="38" fill="url(#panel)" stroke="#24304a" stroke-width="4" filter="url(#softShadow)"/>
+
+  <g transform="translate(112 86)">
+    <text x="0" y="0" fill="#10a7a7" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">给 6-10 岁孩子的趣味数学乐园</text>
+    <text x="0" y="76" fill="#24304a" font-family="Arial, sans-serif" font-size="74" font-weight="900">
+      <tspan x="0" dy="0">和小圆一起</tspan>
+      <tspan x="0" dy="76">把数学变成冒</tspan>
+      <tspan x="0" dy="76">险游戏。</tspan>
+    </text>
+    <text x="0" y="330" fill="#65728a" font-family="Arial, sans-serif" font-size="21" font-weight="600">
+      <tspan x="0" dy="0">通过卡通任务、即时反馈和星星奖励，轻松练习加减法、</tspan>
+      <tspan x="0" dy="34">图形和生活应用题。</tspan>
+    </text>
+
+    <g transform="translate(0 422)">
+      <rect x="0" y="0" width="122" height="56" rx="28" fill="#4d79ff" stroke="#24304a" stroke-width="4"/>
+      <path d="M12 56h98c-9 11-22 18-42 18H28C13 74 2 65 0 52z" fill="#24304a"/>
+      <text x="61" y="36" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="800" text-anchor="middle">开始闯关</text>
+    </g>
+    <g transform="translate(148 422)">
+      <rect x="0" y="0" width="122" height="56" rx="28" fill="#ffd657" stroke="#24304a" stroke-width="4"/>
+      <path d="M12 56h98c-9 11-22 18-42 18H28C13 74 2 65 0 52z" fill="#24304a"/>
+      <text x="61" y="36" fill="#24304a" font-family="Arial, sans-serif" font-size="18" font-weight="800" text-anchor="middle">查看课程</text>
+    </g>
+  </g>
+
+  <g transform="translate(665 112)">
+    <rect x="0" y="0" width="410" height="365" rx="34" fill="url(#screen)" stroke="#24304a" stroke-width="5"/>
+    <path d="M36 330h338c-9 12-24 20-48 20H84c-25 0-40-8-48-20z" fill="#ffffff" opacity="0.38"/>
+
+    <g transform="translate(90 70)">
+      <ellipse cx="55" cy="48" rx="34" ry="45" fill="#ffb285" stroke="#24304a" stroke-width="4"/>
+      <ellipse cx="205" cy="54" rx="34" ry="45" fill="#ffb285" stroke="#24304a" stroke-width="4"/>
+      <ellipse cx="130" cy="138" rx="105" ry="105" fill="#ffd858" stroke="#24304a" stroke-width="5"/>
+      <ellipse cx="13" cy="138" rx="39" ry="58" fill="#ffb285" stroke="#24304a" stroke-width="5" transform="rotate(12 13 138)"/>
+      <ellipse cx="247" cy="138" rx="39" ry="58" fill="#ffb285" stroke="#24304a" stroke-width="5" transform="rotate(-12 247 138)"/>
+      <ellipse cx="92" cy="118" rx="12" ry="18" fill="#24304a"/>
+      <ellipse cx="170" cy="118" rx="12" ry="18" fill="#24304a"/>
+      <circle cx="70" cy="158" r="9" fill="#ff8cb1" opacity="0.75"/>
+      <circle cx="194" cy="158" r="9" fill="#ff8cb1" opacity="0.75"/>
+      <rect x="121" y="153" width="32" height="26" rx="13" fill="#ff7467" stroke="#24304a" stroke-width="3"/>
+    </g>
+
+    <g transform="translate(198 274)">
+      <rect x="0" y="0" width="190" height="76" rx="24" fill="#fff" stroke="#24304a" stroke-width="5"/>
+      <text x="22" y="32" fill="#24304a" font-family="Arial, sans-serif" font-size="17" font-weight="800">今天要收集 5 颗星</text>
+      <text x="22" y="58" fill="#24304a" font-family="Arial, sans-serif" font-size="17" font-weight="800">星！</text>
+    </g>
+  </g>
+
+  <g transform="translate(115 615)">
+    <rect x="0" y="0" width="970" height="78" rx="26" fill="#fff" stroke="#24304a" stroke-width="4"/>
+    <text x="160" y="36" fill="#ff6e64" font-family="Arial, sans-serif" font-size="34" font-weight="900" text-anchor="middle">12</text>
+    <text x="160" y="62" fill="#24304a" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">个故事任务</text>
+    <text x="485" y="36" fill="#ff6e64" font-family="Arial, sans-serif" font-size="34" font-weight="900" text-anchor="middle">4</text>
+    <text x="485" y="62" fill="#24304a" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">类能力训练</text>
+    <text x="810" y="36" fill="#ff6e64" font-family="Arial, sans-serif" font-size="34" font-weight="900" text-anchor="middle">100%</text>
+    <text x="810" y="62" fill="#24304a" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">即时鼓励反馈</text>
+  </g>
+</svg>

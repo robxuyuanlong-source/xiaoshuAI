@@ -1,0 +1,45 @@
+{
+  "name": "learningsystem_tmp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/prepare-standalone.mjs",
+    "start": "node .next/standalone/server.js",
+    "start:next": "next start",
+    "demo": "node --experimental-strip-types --experimental-specifier-resolution=node scripts/start-demo.mjs",
+    "demo:seed": "node --experimental-strip-types --experimental-specifier-resolution=node scripts/seed-demo.mjs",
+    "demo:seed:cnn": "node --experimental-strip-types --experimental-specifier-resolution=node scripts/seed-cnn-demo.mjs",
+    "deploy:up": "node scripts/deploy-production.mjs",
+    "evaluate": "node --experimental-strip-types --experimental-specifier-resolution=node scripts/run-evaluation.mjs",
+    "evaluate:live": "node --experimental-strip-types --experimental-specifier-resolution=node scripts/run-live-evaluation.mjs",
+    "package:competition": "pwsh -NoProfile -ExecutionPolicy Bypass -File scripts/create-competition-package.ps1",
+    "lint": "eslint",
+    "test": "node --test --experimental-strip-types --experimental-specifier-resolution=node \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "katex": "^0.16.44",
+    "next": "16.2.2",
+    "openai": "^6.33.0",
+    "pdf-parse": "^2.4.5",
+    "prismjs": "^1.30.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "rehype-katex": "^7.0.1",
+    "remark-breaks": "^4.0.0",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
+    "word-extractor": "^1.0.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

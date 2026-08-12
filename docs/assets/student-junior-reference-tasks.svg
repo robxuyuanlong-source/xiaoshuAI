@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">低龄学生端参考图：今日小岛与答题区</title>
+  <desc id="desc">基于会话中上传参考图整理的低龄主题视觉稿：学习路线卡、今日小岛、快问快答和星星背包。</desc>
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff3d8"/>
+      <stop offset="0.5" stop-color="#b8f2ff"/>
+      <stop offset="1" stop-color="#e8ddff"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fffa"/>
+      <stop offset="1" stop-color="#ecf8ff"/>
+    </linearGradient>
+    <pattern id="triangles" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M0 0h52L26 26z" fill="#ffffff" opacity="0.14"/>
+      <path d="M26 26h52L52 52z" fill="#ffffff" opacity="0.1"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="0" flood-color="#24304a" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#page)"/>
+  <rect width="1200" height="900" fill="url(#triangles)" opacity="0.75"/>
+
+  <g transform="translate(78 40)">
+    <rect x="0" y="0" width="1044" height="410" rx="34" fill="url(#panel)" stroke="#24304a" stroke-width="4" filter="url(#shadow)"/>
+    <text x="36" y="92" fill="#10a7a7" font-family="Arial, sans-serif" font-size="17" font-weight="800">学习路线</text>
+    <text x="626" y="74" fill="#24304a" font-family="Arial, sans-serif" font-size="54" font-weight="900">选择你的今日小岛</text>
+
+    <g transform="translate(36 150)">
+      <rect x="0" y="0" width="300" height="250" rx="28" fill="#ffd0b8" stroke="#24304a" stroke-width="4"/>
+      <path d="M18 250h264c-8 10-22 16-48 16H66c-26 0-40-6-48-16z" fill="#24304a"/>
+      <text x="42" y="62" font-size="40">🍓</text>
+      <text x="42" y="120" fill="#24304a" font-family="Arial, sans-serif" font-size="22" font-weight="900">果篮加减法</text>
+      <text x="42" y="170" fill="#65728a" font-family="Arial, sans-serif" font-size="18" font-weight="600">
+        <tspan x="42" dy="0">用水果凑十、拆分数字，</tspan>
+        <tspan x="42" dy="30">理解加减之间的关系。</tspan>
+      </text>
+      <rect x="42" y="202" width="126" height="48" rx="24" fill="#fff" stroke="#24304a" stroke-width="4"/>
+      <text x="105" y="233" fill="#111827" font-family="Arial, sans-serif" font-size="17" font-weight="900" text-anchor="middle">学习 15 分钟</text>
+    </g>
+
+    <g transform="translate(366 150)">
+      <rect x="0" y="0" width="300" height="250" rx="28" fill="#c6f4dd" stroke="#24304a" stroke-width="4"/>
+      <path d="M18 250h264c-8 10-22 16-48 16H66c-26 0-40-6-48-16z" fill="#24304a"/>
+      <text x="42" y="62" font-size="40">🧩</text>
+      <text x="42" y="120" fill="#24304a" font-family="Arial, sans-serif" font-size="22" font-weight="900">图形拼拼乐</text>
+      <text x="42" y="170" fill="#65728a" font-family="Arial, sans-serif" font-size="18" font-weight="600">
+        <tspan x="42" dy="0">认识三角形、圆形和长方形，</tspan>
+        <tspan x="42" dy="30">练习空间观察力。</tspan>
+      </text>
+      <rect x="42" y="202" width="126" height="48" rx="24" fill="#fff" stroke="#24304a" stroke-width="4"/>
+      <text x="105" y="233" fill="#111827" font-family="Arial, sans-serif" font-size="17" font-weight="900" text-anchor="middle">完成 8 个挑战</text>
+    </g>
+
+    <g transform="translate(696 150)">
+      <rect x="0" y="0" width="300" height="250" rx="28" fill="#fff0a8" stroke="#24304a" stroke-width="4"/>
+      <path d="M18 250h264c-8 10-22 16-48 16H66c-26 0-40-6-48-16z" fill="#24304a"/>
+      <text x="42" y="62" font-size="40">⏰</text>
+      <text x="42" y="120" fill="#24304a" font-family="Arial, sans-serif" font-size="22" font-weight="900">时间小侦探</text>
+      <text x="42" y="170" fill="#65728a" font-family="Arial, sans-serif" font-size="18" font-weight="600">
+        <tspan x="42" dy="0">从钟面、日程和故事题里</tspan>
+        <tspan x="42" dy="30">学会读时间和安排顺序。</tspan>
+      </text>
+      <rect x="42" y="202" width="102" height="48" rx="24" fill="#fff" stroke="#24304a" stroke-width="4"/>
+      <text x="93" y="233" fill="#111827" font-family="Arial, sans-serif" font-size="17" font-weight="900" text-anchor="middle">解锁任务</text>
+    </g>
+  </g>
+
+  <g transform="translate(78 500)">
+    <rect x="0" y="0" width="1044" height="360" rx="34" fill="#fffaf0" stroke="#24304a" stroke-width="4" filter="url(#shadow)"/>
+
+    <g transform="translate(36 42)">
+      <rect x="0" y="0" width="654" height="276" rx="28" fill="#fff8e8" stroke="#24304a" stroke-width="4"/>
+      <text x="28" y="54" fill="#10a7a7" font-family="Arial, sans-serif" font-size="17" font-weight="800">快问快答</text>
+      <text x="28" y="124" fill="#24304a" font-family="Arial, sans-serif" font-size="54" font-weight="900">加载题目中...</text>
+      <text x="28" y="202" fill="#65728a" font-family="Arial, sans-serif" font-size="18" font-weight="700">选一个答案，小圆会给你提示。</text>
+      <rect x="28" y="232" width="104" height="54" rx="27" fill="#4d79ff" stroke="#24304a" stroke-width="4"/>
+      <path d="M40 286h80c-7 8-18 13-36 13H58c-13 0-23-5-30-13z" fill="#24304a"/>
+      <text x="80" y="267" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">下一题</text>
+    </g>
+
+    <g transform="translate(730 42)">
+      <rect x="0" y="0" width="276" height="276" rx="28" fill="#fff8e8" stroke="#24304a" stroke-width="4"/>
+      <circle cx="138" cy="78" r="48" fill="#ffda4f" stroke="#24304a" stroke-width="4"/>
+      <path d="M138 42l13 27 30 4-22 21 5 30-26-14-26 14 5-30-22-21 30-4z" fill="#f7c722" stroke="#e6b400" stroke-width="2"/>
+      <text x="138" y="150" fill="#24304a" font-family="Arial, sans-serif" font-size="24" font-weight="900" text-anchor="middle">星星背包</text>
+      <text x="138" y="200" fill="#24304a" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">0 颗星已收集</text>
+      <rect x="56" y="222" width="164" height="18" rx="9" fill="#dfe8fb" stroke="#24304a" stroke-width="3"/>
+      <text x="138" y="266" fill="#65728a" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">答对获星，答错也会有提示。</text>
+    </g>
+  </g>
+</svg>

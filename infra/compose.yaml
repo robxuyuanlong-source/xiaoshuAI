@@ -1,0 +1,61 @@
+name: xiaoshu-ai
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      COOKIE_SECURE: ${COOKIE_SECURE:?Set COOKIE_SECURE in infra/deploy.env}
+      DEMO_MODE: "false"
+      HOSTNAME: 0.0.0.0
+      LEARNING_SYSTEM_DATABASE_PATH: /app/data/app.db
+      LOG_ERRORS: ${LOG_ERRORS:-true}
+      LOG_PERF: ${LOG_PERF:-true}
+      MODEL_CONFIG_ENCRYPTION_KEY: ${MODEL_CONFIG_ENCRYPTION_KEY:?Set MODEL_CONFIG_ENCRYPTION_KEY in infra/deploy.env}
+      NODE_ENV: production
+      OPENAI_API_KEY: ${OPENAI_API_KEY:?Set OPENAI_API_KEY in infra/deploy.env}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      OPENAI_MAX_RETRIES: ${OPENAI_MAX_RETRIES:-0}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      OPENAI_REASONING_EFFORT: ${OPENAI_REASONING_EFFORT:-}
+      OPENAI_TIMEOUT_MS: ${OPENAI_TIMEOUT_MS:-180000}
+      PORT: 3000
+    expose:
+      - "3000"
+    volumes:
+      - app-data:/app/data
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/api/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      start_period: 20s
+      retries: 4
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      APP_ADDRESS: ${APP_ADDRESS:?Set APP_ADDRESS in infra/deploy.env}
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+      - "${HTTPS_PORT:-443}:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-config:/config
+      - caddy-data:/data
+
+volumes:
+  app-data:
+  caddy-config:
+  caddy-data:
+

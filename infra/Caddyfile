@@ -1,0 +1,15 @@
+# APP_ADDRESS should be a public domain for automatic HTTPS. During a local
+# smoke test it may be set to :80, with COOKIE_SECURE=false in deploy.env.
+{$APP_ADDRESS} {
+  encode zstd gzip
+  reverse_proxy app:3000
+
+  header {
+    -Server
+    Permissions-Policy "camera=(), geolocation=(), microphone=()"
+    Referrer-Policy "strict-origin-when-cross-origin"
+    X-Content-Type-Options "nosniff"
+    X-Frame-Options "SAMEORIGIN"
+  }
+}
+

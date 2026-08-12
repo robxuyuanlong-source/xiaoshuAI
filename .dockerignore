@@ -1,0 +1,18 @@
+# Keep build context deterministic and prevent local credentials or user data
+# from being copied into an intermediate Docker layer.
+.git
+.next
+node_modules
+.runtime
+data/*.db
+data/*.db-shm
+data/*.db-wal
+.env*
+infra/deploy.env
+infra/deploy.env
+evaluation-output
+output
+tmp
+coverage
+*.log
+*.tsbuildinfo

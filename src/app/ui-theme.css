@@ -1,0 +1,585 @@
+:root {
+  --ui-shell-home-bg:
+    radial-gradient(circle at top, #f5efe7 0%, transparent 42%),
+    linear-gradient(180deg, #faf9f5 0%, #f3f0e8 100%);
+  --ui-shell-student-bg:
+    radial-gradient(circle at top, #f6efe4 0%, transparent 38%),
+    linear-gradient(180deg, #fcfaf6 0%, #f2eee6 100%);
+  --ui-shell-auth-bg:
+    radial-gradient(circle at top, #f5efe7 0%, transparent 42%),
+    linear-gradient(180deg, #faf9f5 0%, #f3f0e8 100%);
+  --ui-shell-admin-bg: var(--claude-bg-100);
+  --ui-shell-studio-bg: var(--claude-bg-100);
+  --ui-primary-gradient: linear-gradient(135deg, #141413 0%, #1e1e1c 100%);
+  --ui-primary-shadow: 0 14px 28px rgba(20, 20, 19, 0.12);
+  --ui-support-accent: #397259;
+  --ui-attention-accent: #b8782f;
+  --ui-info-accent: #54728b;
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+}
+
+body::before,
+body::after {
+  content: '';
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  transition: opacity 220ms ease;
+  z-index: -1;
+}
+
+body[data-ui-theme='sage'] {
+  --claude-bg-000: oklch(0.992 0.004 168);
+  --claude-bg-100: oklch(0.968 0.012 168);
+  --claude-bg-200: oklch(0.942 0.018 168);
+  --claude-bg-300: oklch(0.906 0.026 168);
+  --claude-text-100: oklch(0.25 0.026 174);
+  --claude-text-300: oklch(0.39 0.03 174);
+  --claude-text-500: oklch(0.5 0.026 174);
+  --claude-border: oklch(0.74 0.035 168 / 0.42);
+  --claude-border-strong: oklch(0.57 0.055 168 / 0.58);
+  --claude-accent: oklch(0.48 0.09 166);
+  --claude-accent-soft: oklch(0.91 0.04 166);
+  --claude-focus: oklch(0.43 0.1 166);
+  --claude-shadow: 0 20px 44px oklch(0.28 0.035 172 / 0.08);
+  --ui-support-accent: oklch(0.62 0.14 32);
+  --ui-attention-accent: oklch(0.68 0.12 74);
+  --ui-info-accent: oklch(0.56 0.08 232);
+  --ui-shell-home-bg: oklch(0.968 0.012 168);
+  --ui-shell-student-bg: linear-gradient(
+    180deg,
+    oklch(0.982 0.008 168) 0%,
+    oklch(0.945 0.018 168) 100%
+  );
+  --ui-shell-auth-bg: linear-gradient(
+    180deg,
+    oklch(0.978 0.009 168) 0%,
+    oklch(0.944 0.018 168) 100%
+  );
+  --ui-shell-admin-bg: linear-gradient(
+    180deg,
+    oklch(0.976 0.01 168) 0%,
+    oklch(0.938 0.02 168) 100%
+  );
+  --ui-shell-studio-bg: linear-gradient(
+    180deg,
+    oklch(0.982 0.008 168) 0%,
+    oklch(0.942 0.02 168) 100%
+  );
+  --ui-primary-gradient: linear-gradient(
+    135deg,
+    oklch(0.37 0.065 170) 0%,
+    oklch(0.48 0.09 166) 100%
+  );
+  --ui-primary-shadow: 0 15px 30px oklch(0.36 0.065 170 / 0.18);
+}
+
+body[data-ui-theme='sage'] ::selection {
+  background: oklch(0.78 0.075 166 / 0.32);
+}
+
+body[data-ui-theme='balanced'] {
+  --claude-bg-000: rgba(255, 252, 244, 0.92);
+  --claude-bg-100: #fff6df;
+  --claude-bg-200: rgba(255, 248, 230, 0.82);
+  --claude-bg-300: rgba(255, 239, 206, 0.78);
+  --claude-text-100: #2a2417;
+  --claude-text-300: #5d4d31;
+  --claude-text-500: #8b7650;
+  --claude-border: rgba(171, 122, 62, 0.18);
+  --claude-border-strong: rgba(171, 122, 62, 0.32);
+  --claude-accent: #cf7a2a;
+  --claude-accent-soft: rgba(235, 177, 89, 0.16);
+  --claude-shadow: 0 24px 64px rgba(164, 115, 53, 0.12);
+  --ui-shell-home-bg:
+    radial-gradient(circle at 14% 10%, rgba(241, 193, 91, 0.24), transparent 28%),
+    radial-gradient(circle at 86% 6%, rgba(127, 211, 183, 0.16), transparent 24%),
+    linear-gradient(180deg, #fff9ea 0%, #fff2d7 52%, #fff8e6 100%);
+  --ui-shell-student-bg:
+    radial-gradient(circle at 14% 10%, rgba(241, 193, 91, 0.22), transparent 28%),
+    radial-gradient(circle at 88% 8%, rgba(127, 211, 183, 0.18), transparent 26%),
+    linear-gradient(180deg, #fff9ea 0%, #fff3da 52%, #fff8e8 100%);
+  --ui-shell-auth-bg:
+    radial-gradient(circle at 18% 14%, rgba(241, 193, 91, 0.22), transparent 30%),
+    radial-gradient(circle at 84% 10%, rgba(127, 211, 183, 0.14), transparent 24%),
+    linear-gradient(180deg, #fff9ea 0%, #fff2d6 100%);
+  --ui-shell-admin-bg:
+    radial-gradient(circle at top right, rgba(241, 193, 91, 0.18), transparent 24%),
+    linear-gradient(180deg, #fff8e6 0%, #fff1d2 100%);
+  --ui-shell-studio-bg:
+    radial-gradient(circle at 82% 0%, rgba(127, 211, 183, 0.12), transparent 24%),
+    linear-gradient(180deg, rgba(255, 249, 235, 0.98) 0%, rgba(255, 241, 210, 0.96) 100%);
+  --ui-primary-gradient: linear-gradient(135deg, #cf7a2a 0%, #e9ae4a 100%);
+  --ui-primary-shadow: 0 16px 34px rgba(207, 122, 42, 0.24);
+  --ui-support-accent: #397259;
+  --ui-attention-accent: #b85f45;
+  --ui-info-accent: #4f7890;
+}
+
+body[data-ui-theme='balanced']::before {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(241, 193, 91, 0.18), transparent 22%),
+    radial-gradient(circle at 88% 0%, rgba(127, 211, 183, 0.12), transparent 20%),
+    radial-gradient(circle at 50% 100%, rgba(255, 226, 157, 0.16), transparent 26%);
+  opacity: 1;
+}
+
+body[data-ui-theme='balanced']::after {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.18) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(circle at center, black 22%, transparent 82%);
+  opacity: 0.58;
+}
+
+body[data-ui-theme='balanced'] ::selection {
+  background: rgba(207, 122, 42, 0.18);
+}
+
+body[data-ui-theme='vivid'] {
+  --claude-bg-000: rgba(255, 255, 255, 0.8);
+  --claude-bg-100: #eef4ff;
+  --claude-bg-200: rgba(255, 255, 255, 0.66);
+  --claude-bg-300: rgba(255, 255, 255, 0.5);
+  --claude-text-100: #0f1734;
+  --claude-text-300: #33405f;
+  --claude-text-500: #66729a;
+  --claude-border: rgba(72, 96, 255, 0.16);
+  --claude-border-strong: rgba(72, 96, 255, 0.28);
+  --claude-accent: #2d5bff;
+  --claude-accent-soft: rgba(45, 91, 255, 0.12);
+  --claude-shadow: 0 28px 70px rgba(33, 54, 138, 0.16);
+  --ui-shell-home-bg:
+    radial-gradient(circle at 18% 12%, rgba(45, 91, 255, 0.2), transparent 28%),
+    radial-gradient(circle at 82% 8%, rgba(236, 72, 153, 0.16), transparent 24%),
+    linear-gradient(180deg, #f7f9ff 0%, #edf3ff 48%, #f9fbff 100%);
+  --ui-shell-student-bg:
+    radial-gradient(circle at 12% 10%, rgba(45, 91, 255, 0.18), transparent 26%),
+    radial-gradient(circle at 88% 12%, rgba(139, 92, 246, 0.16), transparent 28%),
+    linear-gradient(180deg, #f5f8ff 0%, #edf3ff 52%, #f9fbff 100%);
+  --ui-shell-auth-bg:
+    radial-gradient(circle at 20% 14%, rgba(45, 91, 255, 0.22), transparent 30%),
+    radial-gradient(circle at 84% 10%, rgba(236, 72, 153, 0.18), transparent 26%),
+    linear-gradient(180deg, #f7f9ff 0%, #edf3ff 100%);
+  --ui-shell-admin-bg:
+    radial-gradient(circle at top right, rgba(45, 91, 255, 0.12), transparent 24%),
+    linear-gradient(180deg, #f5f8ff 0%, #edf3ff 100%);
+  --ui-shell-studio-bg: linear-gradient(
+    180deg,
+    rgba(244, 247, 255, 0.96) 0%,
+    rgba(235, 242, 255, 0.96) 100%
+  );
+  --ui-primary-gradient: linear-gradient(135deg, #2d5bff 0%, #7c3aed 54%, #ec4899 100%);
+  --ui-primary-shadow: 0 18px 42px rgba(72, 96, 255, 0.28);
+  --ui-support-accent: #c13d87;
+  --ui-attention-accent: #d8732f;
+  --ui-info-accent: #0b89ae;
+}
+
+body[data-ui-theme='vivid']::before {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(45, 91, 255, 0.16), transparent 24%),
+    radial-gradient(circle at 88% 0%, rgba(236, 72, 153, 0.12), transparent 26%),
+    radial-gradient(circle at 50% 100%, rgba(14, 165, 233, 0.12), transparent 28%);
+  opacity: 1;
+}
+
+body[data-ui-theme='vivid']::after {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: radial-gradient(circle at center, black 24%, transparent 78%);
+  opacity: 1;
+}
+
+body[data-ui-theme='vivid'] .claude-card,
+body[data-ui-theme='vivid'] .claude-soft-card,
+body[data-ui-theme='vivid'] .claude-button-secondary {
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+body[data-ui-theme='vivid'] .claude-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.84) 0%, rgba(242, 247, 255, 0.76) 100%);
+  border-color: rgba(255, 255, 255, 0.62);
+  box-shadow:
+    0 30px 82px rgba(27, 45, 112, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+body[data-ui-theme='vivid'] .claude-soft-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.66) 0%, rgba(241, 246, 255, 0.58) 100%);
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 22px 58px rgba(27, 45, 112, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.62);
+}
+
+body[data-ui-theme='vivid'] .claude-button-secondary {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: rgba(114, 130, 255, 0.18);
+  box-shadow: 0 12px 30px rgba(48, 73, 166, 0.08);
+}
+
+body[data-ui-theme='vivid'] .claude-button-secondary:hover {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(72, 96, 255, 0.26);
+}
+
+body[data-ui-theme='vivid'] .claude-pill {
+  background: rgba(255, 255, 255, 0.68);
+  border-color: rgba(72, 96, 255, 0.12);
+}
+
+body[data-ui-theme='vivid'] .claude-accent-pill {
+  background: rgba(45, 91, 255, 0.12);
+  border-color: rgba(45, 91, 255, 0.16);
+}
+
+body[data-ui-theme='vivid'] .claude-button-primary {
+  filter: saturate(1.08);
+}
+
+body[data-ui-theme='vivid'] .claude-button-primary:hover {
+  box-shadow: 0 22px 52px rgba(72, 96, 255, 0.32);
+  transform: translateY(-1px);
+}
+
+body[data-ui-theme='vivid'] ::selection {
+  background: rgba(45, 91, 255, 0.2);
+}
+
+.theme-shell-admin {
+  background: var(--ui-shell-admin-bg);
+}
+
+.theme-shell-auth {
+  background: var(--ui-shell-auth-bg);
+}
+
+.theme-shell-home {
+  background: var(--ui-shell-home-bg);
+}
+
+.theme-shell-student {
+  background: var(--ui-shell-student-bg);
+}
+
+.theme-shell-studio {
+  background: var(--ui-shell-studio-bg);
+}
+
+.student-hero-surface {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top right, rgba(150, 93, 59, 0.16), transparent 30%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(246, 243, 235, 0.94) 100%);
+  border-color: rgba(31, 30, 29, 0.12);
+}
+
+.student-hero-surface::before {
+  content: '';
+  position: absolute;
+  inset: auto -14% -42% 42%;
+  height: 220px;
+  background: radial-gradient(circle, rgba(150, 93, 59, 0.16), transparent 68%);
+  pointer-events: none;
+}
+
+.student-hero-surface::after,
+.student-nav-shell::after {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  border: 1px solid transparent;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease;
+}
+
+.student-hero-surface > * {
+  position: relative;
+  z-index: 1;
+}
+
+.student-hero-spotlight,
+.student-hero-metric,
+.student-nav-shell {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(31, 30, 29, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.student-hero-spotlight {
+  border-radius: 1.55rem;
+  padding: 1.1rem 1.2rem;
+}
+
+.student-hero-metric {
+  border-radius: 1.3rem;
+  min-width: 140px;
+  padding: 0.9rem 1rem;
+}
+
+.student-nav-shell {
+  border-radius: 1.8rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.student-hero-badge {
+  border: 1px solid rgba(150, 93, 59, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.52);
+}
+
+.student-nav-link {
+  position: relative;
+  overflow: hidden;
+}
+
+.student-nav-link-active {
+  background: var(--claude-text-100);
+  color: #fff;
+}
+
+body[data-ui-theme='vivid'] .student-hero-surface {
+  background:
+    radial-gradient(circle at 88% 10%, rgba(236, 72, 153, 0.18), transparent 28%),
+    radial-gradient(circle at 10% 18%, rgba(45, 91, 255, 0.16), transparent 30%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.78) 0%, rgba(237, 244, 255, 0.84) 100%);
+  border-color: rgba(255, 255, 255, 0.56);
+}
+
+body[data-ui-theme='vivid'] .student-hero-surface::before {
+  background: radial-gradient(circle, rgba(45, 91, 255, 0.18), transparent 70%);
+}
+
+body[data-ui-theme='vivid'] .student-hero-surface::after,
+body[data-ui-theme='vivid'] .student-nav-shell::after {
+  border-color: rgba(255, 255, 255, 0.32);
+  opacity: 1;
+}
+
+body[data-ui-theme='vivid'] .student-hero-spotlight,
+body[data-ui-theme='vivid'] .student-hero-metric,
+body[data-ui-theme='vivid'] .student-nav-shell {
+  background: rgba(255, 255, 255, 0.56);
+  border-color: rgba(114, 130, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.54);
+}
+
+body[data-ui-theme='vivid'] .student-hero-badge {
+  background:
+    linear-gradient(135deg, rgba(45, 91, 255, 0.16) 0%, rgba(236, 72, 153, 0.12) 100%);
+  border-color: rgba(114, 130, 255, 0.2);
+}
+
+body[data-ui-theme='vivid'] .student-nav-link-active {
+  background: var(--ui-primary-gradient);
+  border-color: transparent;
+  box-shadow: var(--ui-primary-shadow);
+  color: #fff;
+}
+
+.student-panel-card,
+.student-panel-subcard,
+.workspace-sidebar-shell,
+.workspace-sidebar-rail,
+.workspace-sidebar-counter,
+.workspace-sidebar-intro,
+.workspace-sidebar-chats,
+.workspace-session-card,
+.workspace-session-menu,
+.studio-header-shell,
+.studio-plan-strip,
+.studio-mobile-prompt-strip,
+.studio-composer-card,
+.teaching-mode-status,
+.teaching-mode-pill,
+.message-bubble {
+  position: relative;
+  overflow: hidden;
+}
+
+.student-panel-card::before,
+.student-panel-subcard::before,
+.workspace-sidebar-intro::before,
+.workspace-sidebar-chats::before,
+.workspace-session-card::before,
+.studio-header-shell::before,
+.studio-plan-strip::before,
+.studio-composer-card::before,
+.teaching-mode-status::before,
+.message-bubble::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease;
+}
+
+.workspace-sidebar-shell,
+.workspace-sidebar-rail,
+.workspace-session-card {
+  overflow: visible;
+}
+
+body[data-ui-theme='vivid'] .student-panel-card {
+  background:
+    radial-gradient(circle at 100% 0, rgba(45, 91, 255, 0.1), transparent 32%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(243, 247, 255, 0.74) 100%);
+  border-color: rgba(255, 255, 255, 0.58);
+  box-shadow:
+    0 28px 72px rgba(27, 45, 112, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+body[data-ui-theme='vivid'] .student-panel-card::before,
+body[data-ui-theme='vivid'] .student-panel-subcard::before {
+  background:
+    radial-gradient(circle at 100% 0, rgba(236, 72, 153, 0.12), transparent 34%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.18), transparent 56%);
+  opacity: 1;
+}
+
+body[data-ui-theme='vivid'] .student-panel-subcard {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.66) 0%, rgba(241, 246, 255, 0.58) 100%);
+  border-color: rgba(114, 130, 255, 0.16);
+  box-shadow:
+    0 18px 42px rgba(27, 45, 112, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+body[data-ui-theme='vivid'] .workspace-sidebar-shell,
+body[data-ui-theme='vivid'] .workspace-sidebar-rail {
+  background:
+    linear-gradient(180deg, rgba(239, 244, 255, 0.96) 0%, rgba(233, 240, 255, 0.92) 100%);
+}
+
+body[data-ui-theme='vivid'] .workspace-sidebar-shell::before,
+body[data-ui-theme='vivid'] .workspace-sidebar-rail::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 12% 0, rgba(45, 91, 255, 0.12), transparent 20%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.34), transparent 24%);
+  pointer-events: none;
+}
+
+body[data-ui-theme='vivid'] .workspace-sidebar-counter,
+body[data-ui-theme='vivid'] .workspace-sidebar-intro,
+body[data-ui-theme='vivid'] .workspace-sidebar-chats,
+body[data-ui-theme='vivid'] .workspace-session-menu {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.78) 0%, rgba(241, 246, 255, 0.7) 100%);
+  border-color: rgba(255, 255, 255, 0.56);
+  box-shadow:
+    0 22px 54px rgba(27, 45, 112, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.66);
+}
+
+body[data-ui-theme='vivid'] .workspace-sidebar-intro::before,
+body[data-ui-theme='vivid'] .workspace-sidebar-chats::before,
+body[data-ui-theme='vivid'] .workspace-session-card::before {
+  background:
+    radial-gradient(circle at 100% 0, rgba(45, 91, 255, 0.12), transparent 28%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.18), transparent 58%);
+  opacity: 1;
+}
+
+body[data-ui-theme='vivid'] .workspace-session-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.74) 0%, rgba(243, 247, 255, 0.7) 100%);
+  box-shadow:
+    0 16px 36px rgba(27, 45, 112, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.58);
+}
+
+body[data-ui-theme='vivid'] .workspace-session-card-active {
+  background:
+    linear-gradient(135deg, rgba(232, 239, 255, 0.94) 0%, rgba(250, 235, 248, 0.88) 100%);
+  border-color: rgba(114, 130, 255, 0.24);
+  box-shadow:
+    0 24px 48px rgba(47, 69, 162, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.74);
+}
+
+body[data-ui-theme='vivid'] .studio-header-shell,
+body[data-ui-theme='vivid'] .studio-plan-strip,
+body[data-ui-theme='vivid'] .studio-mobile-prompt-strip,
+body[data-ui-theme='vivid'] .studio-composer-shell {
+  background:
+    linear-gradient(180deg, rgba(245, 248, 255, 0.94) 0%, rgba(237, 243, 255, 0.92) 100%);
+}
+
+body[data-ui-theme='vivid'] .studio-header-shell::before,
+body[data-ui-theme='vivid'] .studio-plan-strip::before,
+body[data-ui-theme='vivid'] .studio-composer-card::before,
+body[data-ui-theme='vivid'] .teaching-mode-status::before,
+body[data-ui-theme='vivid'] .message-bubble::before {
+  background:
+    radial-gradient(circle at 100% 0, rgba(45, 91, 255, 0.1), transparent 28%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.16), transparent 60%);
+  opacity: 1;
+}
+
+body[data-ui-theme='vivid'] .studio-composer-card,
+body[data-ui-theme='vivid'] .teaching-mode-status {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.8) 0%, rgba(242, 247, 255, 0.72) 100%);
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow:
+    0 24px 58px rgba(27, 45, 112, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.66);
+}
+
+body[data-ui-theme='vivid'] .studio-mobile-prompt {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.76) 0%, rgba(242, 247, 255, 0.68) 100%);
+}
+
+body[data-ui-theme='vivid'] .teaching-mode-pill {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.74) 0%, rgba(242, 247, 255, 0.64) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.56);
+}
+
+body[data-ui-theme='vivid'] .teaching-mode-pill-active {
+  background: var(--ui-primary-gradient);
+  border-color: transparent;
+  box-shadow: var(--ui-primary-shadow);
+  color: #fff;
+}
+
+body[data-ui-theme='vivid'] .message-bubble-assistant {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.84) 0%, rgba(242, 247, 255, 0.76) 100%);
+  border-color: rgba(255, 255, 255, 0.58);
+  box-shadow:
+    0 24px 62px rgba(27, 45, 112, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+body[data-ui-theme='vivid'] .message-bubble-user {
+  background:
+    linear-gradient(135deg, rgba(233, 239, 255, 0.92) 0%, rgba(251, 235, 248, 0.84) 100%);
+  border-color: rgba(114, 130, 255, 0.18);
+  box-shadow:
+    0 22px 54px rgba(47, 69, 162, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.66);
+}
